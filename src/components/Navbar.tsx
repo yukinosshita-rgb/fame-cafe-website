@@ -3,8 +3,6 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
-import Image from "next/image";
-
 const navLinks = [
   { label: "Menu", href: "#menu" },
   { label: "About", href: "#about" },
@@ -37,18 +35,14 @@ export default function Navbar() {
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
         <div className="flex h-20 items-center justify-between">
           <a href="#" className="flex items-center gap-3">
-            <Image
-              src="/images/logo.png"
-              alt="Fa-Me Café"
-              width={44}
-              height={44}
-              className="invert brightness-200"
-            />
-            <div className="hidden sm:block">
+            <div className="flex h-11 w-11 items-center justify-center rounded-full border-2 border-fame-gold/60">
+              <span className="font-serif text-base font-bold text-fame-gold tracking-tight">FM</span>
+            </div>
+            <div>
               <p className="font-serif text-xl font-semibold text-white tracking-wide">
                 Fa-Me Café
               </p>
-              <p className="text-[9px] tracking-[0.2em] text-fame-gold/80 italic">
+              <p className="text-[9px] tracking-[0.2em] text-fame-gold/80 italic hidden sm:block">
                 Crafted Perfection in Every Cup
               </p>
             </div>

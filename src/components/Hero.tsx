@@ -18,20 +18,6 @@ export default function Hero() {
 
       <div className="relative z-10 px-6 max-w-7xl mx-auto w-full">
         <div className="max-w-2xl">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7 }}
-          >
-            <Image
-              src="/images/logo.png"
-              alt="Fa-Me Café logo"
-              width={80}
-              height={80}
-              className="invert brightness-200 mb-8 opacity-80"
-            />
-          </motion.div>
-
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
